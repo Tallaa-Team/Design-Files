@@ -1,0 +1,9 @@
+function c = log_cols()
+% Column numbers of the simulation log.
+names = {'t','north','east','h','vn','ve','vup','speed','vair','mach','qdyn','rho', ...
+    'alpha','beta','aoa','roll','pitch','yaw','zenith','p','q','r','thrust','mass','xcg', ...
+    'xcp','sm','iyy','ixx','fax','fay','faz','max','may','maz','mdamp','mjet','accel', ...
+    'ax_g','lat_g','phase','wind','ca','cn','s_rail','acc_up','drag'};
+for k = 1:numel(names), c.(names{k}) = k; end
+c.n = numel(names);
+end
