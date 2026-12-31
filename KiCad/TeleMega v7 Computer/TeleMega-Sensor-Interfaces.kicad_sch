@@ -1,0 +1,2819 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "e7debbcf-86c2-59ca-b2c0-2f97a9baa44c")
+	(paper "A4")
+	(title_block
+		(title "TeleMega v7.0 - Internal sensor interfaces")
+		(date "2026-12-18")
+		(rev "B")
+		(company "MASAR  /  Qassim University")
+		(comment 1 "CDR 8.8    |    Onboard communication signals")
+		(comment 2 "Adapted from Altus Metrum, telemega.sch, rev. 7.0, sheet 1 of 1.")
+	)
+	(lib_symbols
+		(symbol "TeleMega88:ADXL375"
+			(pin_names
+				(offset 1.778)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board no)
+			(property "Reference" "U"
+				(at 0 27.94 0)
+				(effects
+					(font
+						(size 1.87 1.87)
+					)
+				)
+			)
+			(property "Value" "ADXL375"
+				(at 0 23.6855 0)
+				(effects
+					(font
+						(size 2.02 2.02)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.5 1.5)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://altusmetrum.org/TeleMega/v7.0/telemega-sch.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.5 1.5)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "TeleMega v7.0 / High-G Accelerometer / Communication pins only"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.5 1.5)
+					)
+					(hide yes)
+				)
+			)
+			(property "Function" "High-G Accelerometer (SPI1)"
+				(at 0 -25.654 0)
+				(effects
+					(font
+						(size 1.71 1.71)
+						(color 45 45 45 1)
+					)
+				)
+			)
+			(symbol "ADXL375_0_1"
+				(rectangle
+					(start -15.24 20.32)
+					(end 15.24 -21.59)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 21.7805 -3.0099) (xy 20.32 -3.81) (xy 21.7805 -4.6101)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 21.7805 9.6901) (xy 20.32 8.89) (xy 21.7805 8.0899)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 21.7805 16.0401) (xy 20.32 15.24) (xy 21.7805 14.4399)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "ADXL375_1_1"
+				(pin tri_state line
+					(at 20.32 2.54 180)
+					(length 5.08)
+					(name "MISO"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 20.32 8.89 180)
+					(length 5.08)
+					(name "MOSI"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 20.32 15.24 180)
+					(length 5.08)
+					(name "SCLK"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 20.32 -3.81 180)
+					(length 5.08)
+					(name "~{CS}"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 20.32 -10.16 180)
+					(length 5.08)
+					(name "INT1"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 20.32 -16.51 180)
+					(length 5.08)
+					(name "INT2"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "TeleMega88:BMI088"
+			(pin_names
+				(offset 1.778)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board no)
+			(property "Reference" "U"
+				(at 0 33.02 0)
+				(effects
+					(font
+						(size 1.87 1.87)
+					)
+				)
+			)
+			(property "Value" "BMI088"
+				(at 0 28.7655 0)
+				(effects
+					(font
+						(size 2.02 2.02)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.5 1.5)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://altusmetrum.org/TeleMega/v7.0/telemega-sch.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.5 1.5)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "TeleMega v7.0 / Inertial Measurement Unit / Communication pins only"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.5 1.5)
+					)
+					(hide yes)
+				)
+			)
+			(property "Function" "Inertial Measurement Unit (SPI1)"
+				(at 0 -29.464 0)
+				(effects
+					(font
+						(size 1.71 1.71)
+						(color 45 45 45 1)
+					)
+				)
+			)
+			(symbol "BMI088_0_1"
+				(rectangle
+					(start -15.24 25.4)
+					(end 15.24 -25.4)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 21.7805 -6.8199) (xy 20.32 -7.62) (xy 21.7805 -8.4201)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 21.7805 -1.7399) (xy 20.32 -2.54) (xy 21.7805 -3.3401)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 21.7805 16.0401) (xy 20.32 15.24) (xy 21.7805 14.4399)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 21.7805 21.1201) (xy 20.32 20.32) (xy 21.7805 19.5199)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BMI088_1_1"
+				(pin tri_state line
+					(at 20.32 5.08 180)
+					(length 5.08)
+					(name "SDO2"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 20.32 -20.32 180)
+					(length 5.08)
+					(name "INT3"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 20.32 -2.54 180)
+					(length 5.08)
+					(name "CSB1"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 20.32 10.16 180)
+					(length 5.08)
+					(name "SDO1"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 20.32 -15.24 180)
+					(length 5.08)
+					(name "INT1"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 20.32 -7.62 180)
+					(length 5.08)
+					(name "CSB2"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 20.32 20.32 180)
+					(length 5.08)
+					(name "SCK"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 20.32 15.24 180)
+					(length 5.08)
+					(name "SDI"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "TeleMega88:MAX-M10S"
+			(pin_names
+				(offset 1.778)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board no)
+			(property "Reference" "U"
+				(at 0 15.24 0)
+				(effects
+					(font
+						(size 1.87 1.87)
+					)
+				)
+			)
+			(property "Value" "MAX-M10S"
+				(at 0 10.9855 0)
+				(effects
+					(font
+						(size 2.02 2.02)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.5 1.5)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://altusmetrum.org/TeleMega/v7.0/telemega-sch.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.5 1.5)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "TeleMega v7.0 / GNSS Receiver / Communication pins only"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.5 1.5)
+					)
+					(hide yes)
+				)
+			)
+			(property "Function" "GNSS Receiver (UART)"
+				(at 0 -11.684 0)
+				(effects
+					(font
+						(size 1.71 1.71)
+						(color 45 45 45 1)
+					)
+				)
+			)
+			(symbol "MAX-M10S_0_1"
+				(rectangle
+					(start -15.24 7.62)
+					(end 15.24 -7.62)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -21.7805 3.3401) (xy -20.32 2.54) (xy -21.7805 1.7399)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MAX-M10S_1_1"
+				(pin output line
+					(at -20.32 -2.54 0)
+					(length 5.08)
+					(name "TxD1"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 2.54 0)
+					(length 5.08)
+					(name "RxD1"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "TeleMega88:MMC5983MA"
+			(pin_names
+				(offset 1.778)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board no)
+			(property "Reference" "U"
+				(at 0 22.86 0)
+				(effects
+					(font
+						(size 1.87 1.87)
+					)
+				)
+			)
+			(property "Value" "MMC5983MA"
+				(at 0 18.6055 0)
+				(effects
+					(font
+						(size 2.02 2.02)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.5 1.5)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://altusmetrum.org/TeleMega/v7.0/telemega-sch.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.5 1.5)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "TeleMega v7.0 / Magnetometer / Communication pins only"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.5 1.5)
+					)
+					(hide yes)
+				)
+			)
+			(property "Function" "Magnetometer (SPI2)"
+				(at 0 -19.304 0)
+				(effects
+					(font
+						(size 1.71 1.71)
+						(color 45 45 45 1)
+					)
+				)
+			)
+			(symbol "MMC5983MA_0_1"
+				(rectangle
+					(start -15.24 15.24)
+					(end 15.24 -15.24)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -21.7805 -4.2799) (xy -20.32 -5.08) (xy -21.7805 -5.8801)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -21.7805 5.8801) (xy -20.32 5.08) (xy -21.7805 4.2799)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -21.7805 10.9601) (xy -20.32 10.16) (xy -21.7805 9.3599)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MMC5983MA_1_1"
+				(pin input line
+					(at -20.32 10.16 0)
+					(length 5.08)
+					(name "SCL/SPI_SCK"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -20.32 -10.16 0)
+					(length 5.08)
+					(name "INT"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 5.08 0)
+					(length 5.08)
+					(name "SDA/SPI_SDI"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 -5.08 0)
+					(length 5.08)
+					(name "SPI_CS"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at -20.32 0 0)
+					(length 5.08)
+					(name "SPI_SDO"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "TeleMega88:MS5607"
+			(pin_names
+				(offset 1.778)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board no)
+			(property "Reference" "U"
+				(at 0 22.86 0)
+				(effects
+					(font
+						(size 1.87 1.87)
+					)
+				)
+			)
+			(property "Value" "MS5607"
+				(at 0 18.6055 0)
+				(effects
+					(font
+						(size 2.02 2.02)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.5 1.5)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://altusmetrum.org/TeleMega/v7.0/telemega-sch.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.5 1.5)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "TeleMega v7.0 / Barometric Pressure Sensor / Communication pins only"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.5 1.5)
+					)
+					(hide yes)
+				)
+			)
+			(property "Function" "Barometric Pressure Sensor (SPI1)"
+				(at 0 -19.304 0)
+				(effects
+					(font
+						(size 1.71 1.71)
+						(color 45 45 45 1)
+					)
+				)
+			)
+			(symbol "MS5607_0_1"
+				(rectangle
+					(start -15.24 15.24)
+					(end 15.24 -15.24)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -21.7805 -9.3599) (xy -20.32 -10.16) (xy -21.7805 -10.9601)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -21.7805 -4.2799) (xy -20.32 -5.08) (xy -21.7805 -5.8801)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -21.7805 5.8801) (xy -20.32 5.08) (xy -21.7805 4.2799)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -21.7805 10.9601) (xy -20.32 10.16) (xy -21.7805 9.3599)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MS5607_1_1"
+				(pin input line
+					(at -20.32 -5.08 0)
+					(length 5.08)
+					(name "CSB"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 -10.16 0)
+					(length 5.08)
+					(name "CSB"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at -20.32 0 0)
+					(length 5.08)
+					(name "SDO"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 5.08 0)
+					(length 5.08)
+					(name "SDI/SDA"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 10.16 0)
+					(length 5.08)
+					(name "SCLK"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "TeleMega88:STM32L151VCT6"
+			(pin_names
+				(offset 1.778)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board no)
+			(property "Reference" "U"
+				(at 0 63.5 0)
+				(effects
+					(font
+						(size 1.87 1.87)
+					)
+				)
+			)
+			(property "Value" "STM32L151VCT6"
+				(at 0 59.2455 0)
+				(effects
+					(font
+						(size 2.02 2.02)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.5 1.5)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://altusmetrum.org/TeleMega/v7.0/telemega-sch.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.5 1.5)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "TeleMega v7.0 / Microcontroller / Communication pins only"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.5 1.5)
+					)
+					(hide yes)
+				)
+			)
+			(property "Function" "Microcontroller"
+				(at 0 -61.214 0)
+				(effects
+					(font
+						(size 1.71 1.71)
+						(color 45 45 45 1)
+					)
+				)
+			)
+			(symbol "STM32L151VCT6_0_1"
+				(rectangle
+					(start -33.02 55.88)
+					(end 33.02 -57.15)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -39.5605 -51.2699) (xy -38.1 -52.07) (xy -39.5605 -52.8701)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -39.5605 -44.9199) (xy -38.1 -45.72) (xy -39.5605 -46.5201)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -39.5605 -32.2199) (xy -38.1 -33.02) (xy -39.5605 -33.8201)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -39.5605 10.9601) (xy -38.1 10.16) (xy -39.5605 9.3599)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -39.5605 16.0401) (xy -38.1 15.24) (xy -39.5605 14.4399)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -39.5605 41.4401) (xy -38.1 40.64) (xy -39.5605 39.8399)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 39.5605 -51.2699) (xy 38.1 -52.07) (xy 39.5605 -52.8701)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 39.5605 -16.9799) (xy 38.1 -17.78) (xy 39.5605 -18.5801)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 39.5605 -6.8199) (xy 38.1 -7.62) (xy 39.5605 -8.4201)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 39.5605 41.4401) (xy 38.1 40.64) (xy 39.5605 39.8399)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "STM32L151VCT6_1_1"
+				(pin output line
+					(at -38.1 -39.37 0)
+					(length 5.08)
+					(name "PC0"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 38.1 -46.99 180)
+					(length 5.08)
+					(name "PA2/USART2_TX"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 38.1 -52.07 180)
+					(length 5.08)
+					(name "PA3/USART2_RX"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 38.1 50.8 180)
+					(length 5.08)
+					(name "PA5/SPI1_SCK"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 38.1 40.64 180)
+					(length 5.08)
+					(name "PA6/SPI1_MISO"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 38.1 45.72 180)
+					(length 5.08)
+					(name "PA7/SPI1_MOSI"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 38.1 35.56 180)
+					(length 5.08)
+					(name "PC4"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -38.1 50.8 0)
+					(length 5.08)
+					(name "PE13/SPI1_SCK"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -38.1 40.64 0)
+					(length 5.08)
+					(name "PE14/SPI1_MISO"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -38.1 45.72 0)
+					(length 5.08)
+					(name "PE15/SPI1_MOSI"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -38.1 22.86 0)
+					(length 5.08)
+					(name "PC13"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 38.1 -12.7 180)
+					(length 5.08)
+					(name "PA15"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "77"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -38.1 27.94 0)
+					(length 5.08)
+					(name "PC14"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 38.1 2.54 180)
+					(length 5.08)
+					(name "PD1/SPI2_SCK"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "82"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 38.1 -7.62 180)
+					(length 5.08)
+					(name "PD3/SPI2_MISO"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "84"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 38.1 -2.54 180)
+					(length 5.08)
+					(name "PD4/SPI2_MOSI"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "85"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 38.1 -17.78 180)
+					(length 5.08)
+					(name "PD5"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "86"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -38.1 -20.32 0)
+					(length 5.08)
+					(name "PB3/SPI1_SCK"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "89"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -38.1 -33.02 0)
+					(length 5.08)
+					(name "PB4/SPI1_MISO"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "90"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -38.1 -26.67 0)
+					(length 5.08)
+					(name "PB5/SPI1_MOSI"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "91"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -38.1 -52.07 0)
+					(length 5.08)
+					(name "PB8"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "95"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -38.1 -45.72 0)
+					(length 5.08)
+					(name "PB9"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "96"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -38.1 10.16 0)
+					(length 5.08)
+					(name "PE0"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "97"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -38.1 15.24 0)
+					(length 5.08)
+					(name "PE1"
+						(effects
+							(font
+								(size 1.83 1.83)
+							)
+						)
+					)
+					(number "98"
+						(effects
+							(font
+								(size 1.57 1.57)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+	(junction
+		(at 71.12 49.53)
+		(diameter 1)
+		(color 0 0 0 0)
+		(uuid "a5c07101-bd97-5bb3-a7a5-f28ba2ce0c68")
+	)
+	(junction
+		(at 226.06 54.61)
+		(diameter 1)
+		(color 0 0 0 0)
+		(uuid "bb70c371-57e7-51a1-973c-4c33e24c76e5")
+	)
+	(wire
+		(pts
+			(xy 226.06 54.61) (xy 186.69 54.61)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "03967e79-7865-5e23-98b7-018564a23608")
+	)
+	(wire
+		(pts
+			(xy 67.31 39.37) (xy 110.49 39.37)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "13985ac8-b71b-5962-b30c-2e3568d5c87f")
+	)
+	(wire
+		(pts
+			(xy 229.87 54.61) (xy 226.06 54.61)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "1e4e8326-e78c-5b5b-9aa2-c195b24b1aec")
+	)
+	(wire
+		(pts
+			(xy 67.31 142.24) (xy 110.49 142.24)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "2450801e-07b2-5b30-b1ec-eb21e9438ca0")
+	)
+	(wire
+		(pts
+			(xy 67.31 49.53) (xy 71.12 49.53)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "35cc2e74-ea65-5cfa-a14b-f1911a04be16")
+	)
+	(wire
+		(pts
+			(xy 67.31 116.84) (xy 110.49 116.84)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "3f1856e4-c433-52a7-9b4a-30c725a68e47")
+	)
+	(wire
+		(pts
+			(xy 229.87 137.16) (xy 186.69 137.16)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "4b6a5a1e-b2c9-539d-bdc1-73b4abb90b24")
+	)
+	(wire
+		(pts
+			(xy 229.87 49.53) (xy 186.69 49.53)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "56c13d0b-8a33-5f9a-bcf7-b16d18921d08")
+	)
+	(wire
+		(pts
+			(xy 229.87 59.69) (xy 226.06 59.69)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "58164d07-3f9a-5100-8671-0270f0d673b3")
+	)
+	(wire
+		(pts
+			(xy 67.31 110.49) (xy 110.49 110.49)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "5d6fd428-4e95-5536-aa76-91d3d850185f")
+	)
+	(wire
+		(pts
+			(xy 229.87 102.87) (xy 186.69 102.87)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "5f8d4e95-b69d-545b-bfb3-c1b13d504e7d")
+	)
+	(wire
+		(pts
+			(xy 229.87 44.45) (xy 186.69 44.45)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "6d4fccf4-1b78-580a-9cb5-cacae71f150e")
+	)
+	(wire
+		(pts
+			(xy 67.31 123.19) (xy 110.49 123.19)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "8482445c-8c2f-5f6d-a740-8ea8032bf260")
+	)
+	(wire
+		(pts
+			(xy 71.12 54.61) (xy 71.12 49.53)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "89804a2f-f5e8-5329-b78d-cf3b69345615")
+	)
+	(wire
+		(pts
+			(xy 229.87 92.71) (xy 186.69 92.71)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "8cb91a2a-a7e5-51f4-8ad0-d38fdbae6660")
+	)
+	(wire
+		(pts
+			(xy 71.12 49.53) (xy 110.49 49.53)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "9633778e-d342-58cb-b05d-fafd6af05b9f")
+	)
+	(wire
+		(pts
+			(xy 67.31 80.01) (xy 110.49 80.01)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "9640bc00-6693-5f2e-bfe8-2f8f79f3d8e6")
+	)
+	(wire
+		(pts
+			(xy 67.31 135.89) (xy 110.49 135.89)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "9915b23e-708c-548a-a000-c69f82cf9bd3")
+	)
+	(wire
+		(pts
+			(xy 67.31 67.31) (xy 110.49 67.31)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "a65cbf60-231a-5d68-a802-44a72e7fee64")
+	)
+	(wire
+		(pts
+			(xy 226.06 59.69) (xy 226.06 54.61)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "a9a1e753-3a64-5cd5-beeb-2e51eaaae2d3")
+	)
+	(wire
+		(pts
+			(xy 229.87 39.37) (xy 186.69 39.37)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "ad5cf793-bf84-517e-b1e5-943f68ae36f2")
+	)
+	(wire
+		(pts
+			(xy 67.31 74.93) (xy 110.49 74.93)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "b1f2e52b-d3c5-5fb0-9eb8-190e0b648f1c")
+	)
+	(wire
+		(pts
+			(xy 67.31 54.61) (xy 71.12 54.61)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "b59a069d-353c-5a39-a8aa-ce500f3b9254")
+	)
+	(wire
+		(pts
+			(xy 67.31 129.54) (xy 110.49 129.54)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "bd5a6df5-ec6d-535b-83fd-14e1e88c6b9e")
+	)
+	(wire
+		(pts
+			(xy 229.87 142.24) (xy 186.69 142.24)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "ca6235b8-d53e-5707-8dc1-bb9563b7da64")
+	)
+	(wire
+		(pts
+			(xy 67.31 62.23) (xy 110.49 62.23)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "cb1490f4-5451-5cb0-aa75-3e05740c9ff8")
+	)
+	(wire
+		(pts
+			(xy 67.31 44.45) (xy 110.49 44.45)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "d0e99d59-a952-5c24-8ff2-cf6defa55c6b")
+	)
+	(wire
+		(pts
+			(xy 229.87 97.79) (xy 186.69 97.79)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "df370c8b-24f5-5370-bf1d-239a33c26027")
+	)
+	(wire
+		(pts
+			(xy 229.87 87.63) (xy 186.69 87.63)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "ef09ad2a-d1b0-568a-ac1f-659ec95e000f")
+	)
+	(wire
+		(pts
+			(xy 229.87 107.95) (xy 186.69 107.95)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "f9403c5f-65aa-57a6-88bd-e1b2dcf31a59")
+	)
+	(rectangle
+		(start 17.78 15.24)
+		(end 279.4 158.75)
+		(stroke
+			(width 0.3048)
+			(type dash)
+			(color 72 72 72 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid e228dce2-580b-5012-b109-df0e94ded549)
+	)
+	(text "Internal sensor interfaces"
+		(exclude_from_sim no)
+		(at 274.32 21.336 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(color 48 48 48 1)
+			)
+			(justify right)
+		)
+		(uuid "abcab05e-49da-5031-b9e9-8285e9d7812a")
+	)
+	(label "mag_int"
+		(at 201.93 107.95 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "0452745f-d2a0-5b21-8991-5c666e9e6a81")
+	)
+	(label "cs_mag"
+		(at 203.2 102.87 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "13a2ed86-3199-5293-a5cd-1c2ea17e4c8e")
+	)
+	(label "rx2"
+		(at 205.74 142.24 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "13c9cda3-6aff-5406-9d57-5349a6b88227")
+	)
+	(label "ba_sck1"
+		(at 201.93 39.37 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "20415fe1-96d6-5cfa-95c5-acbc7a984218")
+	)
+	(label "accel_int2"
+		(at 81.28 142.24 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "2315a56d-6074-57f2-b819-cc125bd5db05")
+	)
+	(label "tx2"
+		(at 205.74 137.16 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "346d5cb7-f979-5539-8070-a8fa0895232a")
+	)
+	(label "miso1"
+		(at 85.09 49.53 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "3fe0391a-c83e-5d4b-b8b1-69956728f568")
+	)
+	(label "cs_accel"
+		(at 82.55 129.54 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "402a9f11-8d32-54be-827b-ab9e14252adc")
+	)
+	(label "mag_mosi2"
+		(at 200.66 92.71 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "69237c77-d869-5a93-9453-e0e73fb24912")
+	)
+	(label "ac_mosi1"
+		(at 82.55 116.84 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "77f7b4f1-7df7-5eae-9f00-fa40b4bb7cdc")
+	)
+	(label "cs_imu_accel"
+		(at 78.74 62.23 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "84330c45-cde8-5029-b927-94f33e9d117e")
+	)
+	(label "ac_miso1"
+		(at 82.55 123.19 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "845a47f1-355b-5d4c-a256-09d34d0a24eb")
+	)
+	(label "mag_sck2"
+		(at 200.66 87.63 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "87582007-1634-595e-a3a5-7a3395db77cf")
+	)
+	(label "mosi1"
+		(at 85.09 44.45 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "8feb713a-6548-53e6-ae1d-a05a18d09e24")
+	)
+	(label "ba_mosi1"
+		(at 201.93 44.45 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "98b4614a-2b19-5538-a2f2-cba8f2b5d950")
+	)
+	(label "ac_sck1"
+		(at 82.55 110.49 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "9d684ef5-6c16-527a-9fe7-81cd18c7731b")
+	)
+	(label "ba_miso1"
+		(at 201.93 49.53 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "a2475cca-989c-505c-8195-2e8f77ae3501")
+	)
+	(label "cs_imu_gyro"
+		(at 78.74 67.31 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "abf45045-e68b-5911-b0cf-87dea61aeeee")
+	)
+	(label "mag_miso2"
+		(at 200.66 97.79 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "b8900cd2-c6c0-5f77-a9f9-cfe5bef77a73")
+	)
+	(label "imu_gyro_int"
+		(at 78.74 80.01 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "bc2891eb-c242-574a-ac3e-8863639bbdab")
+	)
+	(label "accel_int1"
+		(at 81.28 135.89 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "cc25bb98-1f05-5578-934f-5947363ece30")
+	)
+	(label "imu_accel_int"
+		(at 78.74 74.93 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "cef0968e-8934-5b09-861b-c359f28c5f6e")
+	)
+	(label "sck1"
+		(at 85.09 39.37 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "da7dfa5c-4f37-5cd0-9f8a-4eefa9aadf9a")
+	)
+	(label "cs_pres"
+		(at 201.93 54.61 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+			)
+			(justify left bottom)
+		)
+		(uuid "eb861862-849e-5700-9a51-ce7167b73cb8")
+	)
+	(symbol
+		(lib_id "TeleMega88:ADXL375")
+		(at 46.99 125.73 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "039ffde6-1a6f-5233-980a-c621b68642e5")
+		(property "Reference" "U3"
+			(at 46.99 97.79 0)
+			(effects
+				(font
+					(size 1.87 1.87)
+				)
+			)
+		)
+		(property "Value" "ADXL375"
+			(at 46.99 102.0445 0)
+			(effects
+				(font
+					(size 2.02 2.02)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 46.99 125.73 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://altusmetrum.org/TeleMega/v7.0/telemega-sch.pdf"
+			(at 46.99 125.73 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "TeleMega v7.0 / High-G Accelerometer / Communication pins only"
+			(at 46.99 125.73 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(hide yes)
+			)
+		)
+		(property "Function" "High-G Accelerometer (SPI1)"
+			(at 46.99 151.384 0)
+			(effects
+				(font
+					(size 1.71 1.71)
+					(color 45 45 45 1)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "92d10486-0f9d-53b9-ae59-3c9d583fee85")
+		)
+		(pin "13"
+			(uuid "dee49096-a294-53b5-953a-c51a4f985607")
+		)
+		(pin "12"
+			(uuid "922dd50e-bf7c-594a-b7f9-d574734df7b9")
+		)
+		(pin "7"
+			(uuid "7ea94022-b541-567f-954c-cf7fa90b7a0a")
+		)
+		(pin "8"
+			(uuid "d764eb4a-0a21-5db2-a11a-67dc6422f956")
+		)
+		(pin "9"
+			(uuid "5707b80d-533b-5a1b-8f08-efed9a51dd39")
+		)
+		(instances
+			(project "TeleMega-Sensor-Interfaces"
+				(path "/e7debbcf-86c2-59ca-b2c0-2f97a9baa44c"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TeleMega88:STM32L151VCT6")
+		(at 148.59 90.17 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "052b1386-5091-5cfa-b3a4-f576b09689e7")
+		(property "Reference" "U7"
+			(at 148.59 26.67 0)
+			(effects
+				(font
+					(size 1.87 1.87)
+				)
+			)
+		)
+		(property "Value" "STM32L151VCT6"
+			(at 148.59 30.9245 0)
+			(effects
+				(font
+					(size 2.02 2.02)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 90.17 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://altusmetrum.org/TeleMega/v7.0/telemega-sch.pdf"
+			(at 148.59 90.17 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "TeleMega v7.0 / Microcontroller / Communication pins only"
+			(at 148.59 90.17 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(hide yes)
+			)
+		)
+		(property "Function" "Microcontroller"
+			(at 148.59 151.384 0)
+			(effects
+				(font
+					(size 1.71 1.71)
+					(color 45 45 45 1)
+				)
+			)
+		)
+		(pin "44"
+			(uuid "bec2b516-0ede-5756-9513-bac32f2fc97c")
+		)
+		(pin "46"
+			(uuid "1bb788a2-75eb-5ee5-a385-a15f565eb0ea")
+		)
+		(pin "45"
+			(uuid "e789a1c6-f933-50d5-b90d-3c6b43cdea4d")
+		)
+		(pin "8"
+			(uuid "830be622-3197-5b47-a98e-c514423450f1")
+		)
+		(pin "7"
+			(uuid "978c992a-cfbf-5e87-b869-6867d9b3a874")
+		)
+		(pin "98"
+			(uuid "b128b279-6636-5de3-9275-c25c93bc4b41")
+		)
+		(pin "97"
+			(uuid "98a1369d-a414-5b23-984e-f459cf336b49")
+		)
+		(pin "89"
+			(uuid "a189496c-7e5a-564b-aabf-d09ad467bd13")
+		)
+		(pin "91"
+			(uuid "8669be0a-e1be-5801-999c-34f532588a8c")
+		)
+		(pin "90"
+			(uuid "5a31bc80-fec0-528e-a037-417cb8927e19")
+		)
+		(pin "15"
+			(uuid "793910b0-c9ca-5a4d-aa3a-d6613cf4d5d7")
+		)
+		(pin "96"
+			(uuid "92b64d02-a67b-5f95-a2f3-5d0218310501")
+		)
+		(pin "95"
+			(uuid "af91f636-62d6-598a-928a-ee0746286f23")
+		)
+		(pin "30"
+			(uuid "186bcf04-2b69-5913-b1f3-fada165946f9")
+		)
+		(pin "32"
+			(uuid "1742085d-35ba-51d0-a42d-d5f4fdb9514e")
+		)
+		(pin "31"
+			(uuid "357fd82a-f98b-5c2a-b8e0-b76c1db341a8")
+		)
+		(pin "33"
+			(uuid "ba5f770a-7544-5135-841a-d7db3183dae5")
+		)
+		(pin "82"
+			(uuid "452ec58e-bf4f-5298-ba15-9a282206aa71")
+		)
+		(pin "85"
+			(uuid "4b02d14f-d273-5534-a59d-0dc6349fb8aa")
+		)
+		(pin "84"
+			(uuid "207b272a-ccea-5086-bbb5-a443e237bb28")
+		)
+		(pin "77"
+			(uuid "9181aeac-52c5-5e29-84bd-bc6502206f74")
+		)
+		(pin "86"
+			(uuid "443f6e95-3705-5e8a-b4cb-c67043a13d78")
+		)
+		(pin "25"
+			(uuid "4dab7844-0b5e-53af-932b-bf5c20f427d9")
+		)
+		(pin "26"
+			(uuid "7b2c417a-5648-5ab8-bf9b-282b3692ee59")
+		)
+		(instances
+			(project "TeleMega-Sensor-Interfaces"
+				(path "/e7debbcf-86c2-59ca-b2c0-2f97a9baa44c"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TeleMega88:MMC5983MA")
+		(at 250.19 97.79 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "9136b987-b881-523b-8451-48646c8a1bd3")
+		(property "Reference" "U9"
+			(at 250.19 74.93 0)
+			(effects
+				(font
+					(size 1.87 1.87)
+				)
+			)
+		)
+		(property "Value" "MMC5983MA"
+			(at 250.19 79.1845 0)
+			(effects
+				(font
+					(size 2.02 2.02)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.19 97.79 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://altusmetrum.org/TeleMega/v7.0/telemega-sch.pdf"
+			(at 250.19 97.79 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "TeleMega v7.0 / Magnetometer / Communication pins only"
+			(at 250.19 97.79 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(hide yes)
+			)
+		)
+		(property "Function" "Magnetometer (SPI2)"
+			(at 250.19 117.094 0)
+			(effects
+				(font
+					(size 1.71 1.71)
+					(color 45 45 45 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a012df3a-c3f6-565d-90dc-0bbff3b36550")
+		)
+		(pin "16"
+			(uuid "32b58a5d-4da7-56ae-89d1-0410ab16e16b")
+		)
+		(pin "5"
+			(uuid "06719165-6ace-5444-a92d-21bfd1873938")
+		)
+		(pin "4"
+			(uuid "aa79065d-9ec2-57b2-9e8f-93a812aefd2c")
+		)
+		(pin "15"
+			(uuid "5f7f8e67-7ae7-5725-9200-4173443a8fcb")
+		)
+		(instances
+			(project "TeleMega-Sensor-Interfaces"
+				(path "/e7debbcf-86c2-59ca-b2c0-2f97a9baa44c"
+					(reference "U9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TeleMega88:MS5607")
+		(at 250.19 49.53 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "9e6d1224-f955-501a-a414-156284155461")
+		(property "Reference" "U4"
+			(at 250.19 26.67 0)
+			(effects
+				(font
+					(size 1.87 1.87)
+				)
+			)
+		)
+		(property "Value" "MS5607"
+			(at 250.19 30.9245 0)
+			(effects
+				(font
+					(size 2.02 2.02)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.19 49.53 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://altusmetrum.org/TeleMega/v7.0/telemega-sch.pdf"
+			(at 250.19 49.53 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "TeleMega v7.0 / Barometric Pressure Sensor / Communication pins only"
+			(at 250.19 49.53 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(hide yes)
+			)
+		)
+		(property "Function" "Barometric Pressure Sensor (SPI1)"
+			(at 250.19 68.834 0)
+			(effects
+				(font
+					(size 1.71 1.71)
+					(color 45 45 45 1)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "a3dda17a-08d0-5384-9b67-3d953ac1eaa5")
+		)
+		(pin "7"
+			(uuid "8bf1214c-413b-57df-be0f-8578ce5e2d02")
+		)
+		(pin "6"
+			(uuid "aa069b9d-a425-5ac3-95ee-2826b1a388f3")
+		)
+		(pin "4"
+			(uuid "aeee8e2d-b84f-55a7-b999-d2603ee97e43")
+		)
+		(pin "5"
+			(uuid "480f2874-c1ad-5e92-b10d-36cf9c8494a0")
+		)
+		(instances
+			(project "TeleMega-Sensor-Interfaces"
+				(path "/e7debbcf-86c2-59ca-b2c0-2f97a9baa44c"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TeleMega88:BMI088")
+		(at 46.99 59.69 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "c052f6e5-65c0-5537-b42e-5781712fdbbe")
+		(property "Reference" "U12"
+			(at 46.99 26.67 0)
+			(effects
+				(font
+					(size 1.87 1.87)
+				)
+			)
+		)
+		(property "Value" "BMI088"
+			(at 46.99 30.9245 0)
+			(effects
+				(font
+					(size 2.02 2.02)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 46.99 59.69 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://altusmetrum.org/TeleMega/v7.0/telemega-sch.pdf"
+			(at 46.99 59.69 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "TeleMega v7.0 / Inertial Measurement Unit / Communication pins only"
+			(at 46.99 59.69 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(hide yes)
+			)
+		)
+		(property "Function" "Inertial Measurement Unit (SPI1)"
+			(at 46.99 89.154 0)
+			(effects
+				(font
+					(size 1.71 1.71)
+					(color 45 45 45 1)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "eabfadd9-4752-5a3f-ac84-b57d65274657")
+		)
+		(pin "9"
+			(uuid "27ee6272-b337-5c1c-9409-c413f9eea0ee")
+		)
+		(pin "15"
+			(uuid "21c0ee10-e1ee-5cf1-89eb-5bc75008b5c5")
+		)
+		(pin "10"
+			(uuid "3dc52904-d4e2-5adc-8b8e-1225e1d1737e")
+		)
+		(pin "14"
+			(uuid "1d1361bc-3b35-5f10-a692-6dc6237607a1")
+		)
+		(pin "5"
+			(uuid "99040d70-3ca8-5a51-9ed5-430d2ec03afe")
+		)
+		(pin "16"
+			(uuid "d4da7891-bc54-5a2c-bd48-0de3ea3b585e")
+		)
+		(pin "12"
+			(uuid "524bc4a2-d9db-5753-b2dd-b3e1003095db")
+		)
+		(instances
+			(project "TeleMega-Sensor-Interfaces"
+				(path "/e7debbcf-86c2-59ca-b2c0-2f97a9baa44c"
+					(reference "U12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TeleMega88:MAX-M10S")
+		(at 250.19 139.7 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "e389f2d6-4085-59c5-9b9f-5f7f2fe65a9b")
+		(property "Reference" "U10"
+			(at 250.19 124.46 0)
+			(effects
+				(font
+					(size 1.87 1.87)
+				)
+			)
+		)
+		(property "Value" "MAX-M10S"
+			(at 250.19 128.7145 0)
+			(effects
+				(font
+					(size 2.02 2.02)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.19 139.7 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://altusmetrum.org/TeleMega/v7.0/telemega-sch.pdf"
+			(at 250.19 139.7 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "TeleMega v7.0 / GNSS Receiver / Communication pins only"
+			(at 250.19 139.7 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(hide yes)
+			)
+		)
+		(property "Function" "GNSS Receiver (UART)"
+			(at 250.19 151.384 0)
+			(effects
+				(font
+					(size 1.71 1.71)
+					(color 45 45 45 1)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "9b5b3b33-e949-52d7-b4a4-ecf5a36512fe")
+		)
+		(pin "2"
+			(uuid "6bce62f8-80df-550e-9cb0-b1a6b24f8b89")
+		)
+		(instances
+			(project "TeleMega-Sensor-Interfaces"
+				(path "/e7debbcf-86c2-59ca-b2c0-2f97a9baa44c"
+					(reference "U10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
