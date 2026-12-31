@@ -1214,17 +1214,6 @@
 		)
 		(uuid "8859b15e-ed67-531a-b1a8-3ca18e3497e9")
 	)
-	(polyline
-		(pts
-			(xy 29.21 165.1) (xy 148.59 165.1)
-		)
-		(stroke
-			(width 0.18)
-			(type default)
-			(color 54 111 121 1)
-		)
-		(uuid "b23ab2bb-f781-57c8-b046-382fb88d50b3")
-	)
 	(wire
 		(pts
 			(xy 82.55 81.28) (xy 82.55 87.63)
@@ -1234,17 +1223,6 @@
 			(type default)
 		)
 		(uuid "b271c5d7-2689-5c3c-8436-41da8cce8250")
-	)
-	(polyline
-		(pts
-			(xy 29.21 40.64) (xy 264.16 40.64)
-		)
-		(stroke
-			(width 0.3)
-			(type default)
-			(color 54 111 121 1)
-		)
-		(uuid "b37b5835-4049-59f5-a7cd-9615c803f970")
 	)
 	(wire
 		(pts
@@ -1286,56 +1264,6 @@
 		)
 		(uuid "dfc7e2ac-3ba2-5f6d-8560-4d4fdb8c1d22")
 	)
-	(text "AVIONICS     /     01"
-		(exclude_from_sim no)
-		(at 264.16 30.48 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(bold yes)
-				(color 45 80 90 1)
-			)
-			(justify right)
-		)
-		(uuid "18915e4c-be93-5d79-ac33-35ea218382f2")
-	)
-	(text "MASAR"
-		(exclude_from_sim no)
-		(at 29.21 29.21 0)
-		(effects
-			(font
-				(size 2.7 2.7)
-				(bold yes)
-				(color 45 80 90 1)
-			)
-			(justify left)
-		)
-		(uuid "22cce584-acfb-5608-a69f-98ccb1937906")
-	)
-	(text "J3 represents the recovery interface. A1 uses the manufacturer connector IDs."
-		(exclude_from_sim no)
-		(at 29.21 170.18 0)
-		(effects
-			(font
-				(size 1.35 1.35)
-				(color 45 80 90 1)
-			)
-			(justify left)
-		)
-		(uuid "2bee108d-ee45-5eca-bc00-d326f79bff77")
-	)
-	(text "Blue crosses mark unused terminals. The student logger has a separate supply."
-		(exclude_from_sim no)
-		(at 29.21 175.26 0)
-		(effects
-			(font
-				(size 1.35 1.35)
-				(color 45 80 90 1)
-			)
-			(justify left)
-		)
-		(uuid "6494eeba-21df-551e-aef3-39371022e2fc")
-	)
 	(text "TeleMega v7.0   /   External wiring"
 		(exclude_from_sim no)
 		(at 29.21 35.56 0)
@@ -1347,18 +1275,6 @@
 			(justify left)
 		)
 		(uuid "9fa71b01-1dd0-5bb8-93c4-58b1b7325c84")
-	)
-	(text "The sheet covers external connections only. Hardware validation is pending."
-		(exclude_from_sim no)
-		(at 29.21 180.34 0)
-		(effects
-			(font
-				(size 1.35 1.35)
-				(color 45 80 90 1)
-			)
-			(justify left)
-		)
-		(uuid "bacbd70a-6757-50b0-97f6-f3c592fd3324")
 	)
 	(text "Power jumper"
 		(exclude_from_sim no)
@@ -1383,19 +1299,6 @@
 			(justify right)
 		)
 		(uuid "ccae26ac-843f-58e7-beb5-b9635be0b8be")
-	)
-	(text "INTERFACE NOTES"
-		(exclude_from_sim no)
-		(at 29.21 161.29 0)
-		(effects
-			(font
-				(size 1.42 1.42)
-				(bold yes)
-				(color 45 80 90 1)
-			)
-			(justify left)
-		)
-		(uuid "da56c9f8-026b-5064-b9a3-84f5c959ea91")
 	)
 	(label "SW_OUT"
 		(at 88.9 81.28 0)

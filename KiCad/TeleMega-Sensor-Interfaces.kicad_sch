@@ -1989,19 +1989,6 @@
 		)
 		(uuid e228dce2-580b-5012-b109-df0e94ded549)
 	)
-	(text "TeleMega v7.0 PCB"
-		(exclude_from_sim no)
-		(at 22.86 21.336 0)
-		(effects
-			(font
-				(size 2.1 2.1)
-				(bold yes)
-				(color 48 48 48 1)
-			)
-			(justify left)
-		)
-		(uuid "392d15b3-089e-5044-bd9a-b5444ce25283")
-	)
 	(text "Internal sensor interfaces"
 		(exclude_from_sim no)
 		(at 274.32 21.336 0)
@@ -2013,30 +2000,6 @@
 			(justify right)
 		)
 		(uuid "abcab05e-49da-5031-b9e9-8285e9d7812a")
-	)
-	(text "Arrows point to the receiving pins."
-		(exclude_from_sim no)
-		(at 20.32 176.53 0)
-		(effects
-			(font
-				(size 1.7 1.7)
-				(color 48 48 48 1)
-			)
-			(justify left)
-		)
-		(uuid "d774a7de-0a4b-5863-9432-a8e600ed89f2")
-	)
-	(text "SPI1 uses separate pin groups on ports A, B and E."
-		(exclude_from_sim no)
-		(at 20.32 170.18 0)
-		(effects
-			(font
-				(size 1.7 1.7)
-				(color 48 48 48 1)
-			)
-			(justify left)
-		)
-		(uuid "eae8c136-c63f-56e7-9e09-e1907e210f30")
 	)
 	(label "mag_int"
 		(at 201.93 107.95 0)
