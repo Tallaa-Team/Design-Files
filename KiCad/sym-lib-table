@@ -1,5 +1,0 @@
-(sym_lib_table
-  (version 7)
-  (lib (name "TelemegaV7")(type "KiCad")(uri "${KIPRJMOD}/TelemegaV7.kicad_sym")(options "")(descr ""))
-  (lib (name "TeleMega88")(type "KiCad")(uri "${KIPRJMOD}/TeleMega88.kicad_sym")(options "")(descr "TeleMega v7.0 internal sensor interfaces only"))
-)
